@@ -1,0 +1,22 @@
+# Environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.claude/
+
+# Secrets
+.env
+
+# Full-size data files (sample CSVs are tracked instead)
+all_model_daily_pnl.csv
+all_model_trades.csv
+atm_daily_series.csv
+test_predictions.csv
+s&p500_2010to2023_1500rows.csv
+
+# Superseded draft writeup (see vol_project_2.pdf for the final version)
+vol_project.pdf
