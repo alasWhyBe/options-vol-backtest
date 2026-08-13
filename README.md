@@ -122,3 +122,7 @@ results above is not included in this repository.
 `atm_daily_series.csv` and `test_predictions.csv` are artifacts from an earlier, simpler
 forecast-only iteration of this project; the script that generated them is no longer available,
 so they're included as reference samples only, not reproducible from the code in this repo.
+
+## Credits
+
+Joint project with Roger Holwerda.
